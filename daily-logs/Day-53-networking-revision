@@ -1,0 +1,61 @@
+# 🔐 Day 53/100 – Cybersecurity Learning Journey
+
+## 📚 Today's Focus: Computer Networking & Operating Systems
+
+Today, I revised two important foundations of cybersecurity: **Computer Networking and Operating Systems**. These concepts are essential for understanding system behavior, network communication, security monitoring, and SOC operations.
+
+### 🌐 1. Computer Networking
+
+Topics revised:
+
+- OSI Model and TCP/IP Model
+- TCP vs UDP
+- Common Ports and Protocols
+- IP Addressing and Subnetting
+- DNS, DHCP, ARP, and NAT
+- HTTP vs HTTPS
+- Firewalls and Network Communication
+
+### 💻 2. Operating Systems
+
+Topics revised:
+
+- Windows and Linux Fundamentals
+- File Systems and Permissions
+- Processes and Services
+- Windows Event Logs
+- Essential Linux Commands
+- User Authentication and Access Control
+- System Monitoring
+
+### 🎯 3. Importance for SOC Analysts
+
+Understanding networking and operating systems helps SOC analysts to:
+
+- Understand network traffic and suspicious connections.
+- Analyze Windows and Linux logs.
+- Identify unusual system activities.
+- Investigate security alerts.
+- Improve incident detection and response.
+
+### 💡 Key Takeaway
+
+Networking helps us understand how systems communicate, while operating systems help us understand what happens inside those systems.
+
+Both are essential foundations for effective security monitoring, threat detection, and incident investigation.
+
+### 📈 Learning Outcome
+
+Strengthened my fundamental understanding of networking and operating systems to support my preparation for a **SOC Analyst L1 role**.
+
+### 🚀 Next Step
+
+Continue strengthening practical knowledge through hands-on SOC labs, log analysis, network traffic investigation, and security monitoring.
+
+**Consistency is the key to improvement. One day at a time!**
+
+---
+
+### 🏷️ Tags
+
+`#Cybersecurity` `#SOCAnalyst` `#Networking` `#OperatingSystems` `#BlueTeam` `#InformationSecurity` `#100DaysOfLearning` `#CyberSecurityJourney`
