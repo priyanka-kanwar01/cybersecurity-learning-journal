@@ -1,0 +1,66 @@
+# 🔐 Day 54/100 – Cybersecurity Learning Journey
+
+## 📌 Topic: The Pyramid of Pain
+
+Today, I learned about an important threat intelligence concept: **The Pyramid of Pain**.
+
+The Pyramid of Pain explains how difficult it is for attackers to change different Indicators of Compromise (IOCs) when defenders detect and block them.
+
+## 🎯 Six Levels of the Pyramid of Pain
+
+From **Bottom to Top**:
+
+### 1. Hash Values
+- File hashes such as MD5, SHA-1, and SHA-256.
+- Used to identify malicious files.
+- Relatively easy for attackers to change.
+
+### 2. IP Addresses
+- Identify and block malicious IP addresses.
+- Help detect infrastructure associated with attackers.
+
+### 3. Domain Names
+- Identify suspicious or malicious domains.
+- Commonly associated with phishing and typosquatting campaigns.
+
+### 4. Network Artifacts
+- Detect malicious network patterns and traffic.
+- Examples include Command and Control (C2) communication.
+
+### 5. Tools
+- Identify tools and software used by attackers.
+- Help security teams understand the attacker's capabilities.
+
+### 6. TTPs (Tactics, Techniques & Procedures)
+- Understand attacker behaviour, methods, strategies, and objectives.
+- The most difficult level for attackers to change.
+
+## 💡 Key Takeaways
+
+- Hash values are relatively easy for attackers to change.
+- IP addresses and domain names can be changed to evade detection.
+- TTPs are much harder for attackers to change.
+- Behaviour-based detection provides more valuable long-term threat detection than relying only on static IOCs.
+
+## 🛡️ SOC Analyst Perspective
+
+Understanding the Pyramid of Pain helps SOC analysts move beyond basic IOC detection and focus on identifying attacker behaviour.
+
+It also helps connect threat intelligence with the **MITRE ATT&CK Framework** for better threat detection and investigation.
+
+## 📚 Tools & Concepts
+- Indicators of Compromise (IOCs)
+- Threat Intelligence
+- Pyramid of Pain
+- MITRE ATT&CK
+- Command and Control (C2)
+- Hash Analysis
+- Network Traffic Analysis
+
+## 📈 Learning Outcome
+
+Learned how different indicators help security teams detect malicious activity and why identifying attacker behaviour is important for effective threat detection.
+
+**Continuing to learn, practice, and strengthen my SOC Analyst skills every day!**
+
+#100DaysOfCybersecurity #CyberSecurity #SOCAnalyst #ThreatIntelligence #PyramidOfPain #MITREATTACK #BlueTeam #IncidentResponse
