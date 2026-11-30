@@ -1,0 +1,61 @@
+# 🔐 Day 57/100 | Cybersecurity Learning Journey
+
+## 📌 Topic: Indicators of Compromise (IOCs)
+
+Today, I learned about an important cybersecurity and threat intelligence concept: **Indicators of Compromise (IOCs)**.
+
+### 🔍 What are IOCs?
+
+Indicators of Compromise (IOCs) are pieces of digital evidence that suggest a system, network, or device may have been compromised by a cyberattack.
+
+They help security professionals identify suspicious activities and investigate potential security incidents.
+
+### 📌 Common Types of IOCs
+
+1. **File Hashes**
+   - MD5, SHA-1, SHA-256 values.
+   - Used to identify suspicious or malicious files.
+
+2. **IP Addresses**
+   - IP addresses associated with malicious activities.
+   - Help identify suspicious network connections.
+
+3. **Domain Names & URLs**
+   - Domains and URLs linked to phishing campaigns or malware distribution.
+
+4. **File Names & Paths**
+   - Suspicious filenames or unusual file locations that may indicate malicious activity.
+
+5. **Registry Keys**
+   - Unusual Windows Registry modifications that may indicate malware persistence.
+
+6. **Email Indicators**
+   - Suspicious sender addresses, email headers, and phishing links.
+
+### 🎯 Why Are IOCs Important for SOC Analysts?
+
+- Identify potential security threats.
+- Support threat detection and investigation.
+- Assist in malware and phishing analysis.
+- Correlate suspicious activities across security logs.
+- Support incident response and threat hunting.
+
+### 🛠️ Tools & Platforms for IOC Investigation
+
+| Tool | Purpose |
+|---|---|
+| VirusTotal | Analyze file hashes, URLs, domains, and IP addresses |
+| AbuseIPDB | Check suspicious IP addresses |
+| AlienVault OTX | Explore threat intelligence and IOCs |
+| ThreatFox | Search for malware-related indicators |
+| Hybrid Analysis | Analyze suspicious files and URLs |
+
+### 💡 Key Takeaway
+
+Understanding IOCs is an essential skill for SOC Analysts. Identifying suspicious indicators is one of the first steps in investigating potential security incidents and supporting an effective incident response process.
+
+### 🚀 Learning Progress
+
+Day by day, learning and building practical cybersecurity skills as part of my journey toward becoming a SOC Analyst.
+
+**#100DaysOfCybersecurity #CyberSecurity #SOCAnalyst #IOC #ThreatIntelligence #IncidentResponse #BlueTeam #InfoSec #CyberLearning**
