@@ -1,0 +1,86 @@
+# 🔐 Day 56/100 | Cybersecurity Learning Journey
+
+## 🦠 Topic: ANY.RUN – Interactive Malware Analysis Sandbox
+
+Today, I explored **ANY.RUN**, an interactive malware analysis platform used by cybersecurity professionals to investigate suspicious files and understand malware behavior in a controlled environment.
+
+### 🔍 What is ANY.RUN?
+
+ANY.RUN allows security analysts to execute suspicious files in an isolated environment and observe their behavior in real time.
+
+It helps identify malicious activities, extract Indicators of Compromise (IOCs), and investigate potential threats.
+
+## 📚 Key Concepts Learned
+
+### 1. Signature-Based Detection
+- Detects known malware using unique signatures or hash values.
+- Modern polymorphic malware can modify its code to evade signature-based detection.
+
+### 2. Interactive Sandboxing
+- Executes suspicious files in an isolated environment.
+- Observes malware behavior in real time.
+- Helps investigate malware that attempts to detect sandbox environments.
+
+### 3. Malware Behavior Analysis
+Analyzing:
+- Process execution and child processes.
+- File and registry activities.
+- HTTP requests and network connections.
+- DNS requests and suspicious IP addresses.
+
+### 4. Indicators of Compromise (IOCs)
+Common IOCs include:
+- MD5 and SHA-256 hashes.
+- Malicious IP addresses.
+- Suspicious domains and URLs.
+- Network communication patterns.
+
+### 5. Threat Intelligence
+- Investigating suspicious files, IPs, domains, and URLs.
+- Correlating findings with threat intelligence.
+- Using YARA rules for malware identification.
+
+### 6. Suricata IDS Integration
+- Detecting suspicious network activities.
+- Understanding network-based intrusion detection rules.
+
+### 7. MITRE ATT&CK Mapping
+- Identifying attacker tactics and techniques.
+- Understanding malware behavior through TTPs.
+- Mapping observed activities to MITRE ATT&CK techniques.
+
+## 🎯 Importance for SOC Analysts
+
+Understanding malware behavior helps SOC analysts:
+
+- Investigate suspicious files and security alerts.
+- Identify malicious processes and network connections.
+- Extract and validate IOCs.
+- Recognize potential credential theft and data exfiltration.
+- Improve threat detection and incident investigation.
+
+## 💡 Key Takeaway
+
+Malware detection is not just about identifying a suspicious file or its hash value.
+
+**Understanding what the malware actually does is equally important.**
+
+## 🛠️ Tool Explored
+- ANY.RUN – Interactive Malware Analysis Sandbox
+- VirusTotal – Threat Intelligence
+- Suricata – Network Intrusion Detection
+- MITRE ATT&CK – Adversary Tactics and Techniques
+
+## 🚀 Learning Progress
+
+**Day 58/100 Completed!**
+
+Continuing my journey toward becoming a SOC Analyst by learning malware analysis, threat intelligence, IOC investigation, and incident response.
+
+One Day at a Time. One Skill at a Time.
+
+---
+
+### 🏷️ Tags
+
+#100DaysOfCybersecurity #Day58 #CyberSecurity #SOCAnalyst #MalwareAnalysis #ANYRUN #ThreatIntelligence #MITREATTACK #Suricata #IncidentResponse #InfoSec
