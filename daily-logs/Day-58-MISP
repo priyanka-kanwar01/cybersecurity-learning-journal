@@ -1,0 +1,40 @@
+🔐 **Day 58/100 – 100 Days of Cybersecurity Learning**
+
+🚀 **Topic: MISP – Malware Information Sharing Platform**
+
+Today, I explored **MISP (Malware Information Sharing Platform)**, an open-source threat intelligence platform widely used by SOC teams and cybersecurity professionals to collect, share, store, and analyze threat intelligence.
+
+📌 **Key Learnings:**
+
+🔹 **What is MISP?**
+MISP is an open-source Threat Intelligence Platform (TIP) that helps organizations share and correlate cyber threat information.
+
+🔹 **Key Features of MISP:**
+- Threat Intelligence Sharing
+- IOC Management (Indicators of Compromise)
+- Malware and Campaign Tracking
+- Threat Correlation and Analysis
+- Integration with SIEM and Security Tools
+- Automated Threat Intelligence Exchange
+
+🔹 **Types of IOCs in MISP:**
+- Malicious IP addresses
+- Suspicious Domains
+- File Hashes (MD5, SHA-1, SHA-256)
+- Malicious URLs
+- Email Addresses
+
+🔹 **How SOC Analysts Use MISP:**
+1. Collect threat intelligence.
+2. Import and analyze IOCs.
+3. Correlate indicators with existing threat data.
+4. Identify potential threats.
+5. Enrich SIEM alerts with threat intelligence.
+6. Share relevant intelligence with other security teams.
+
+💡 **Key Takeaway:**
+MISP helps SOC analysts improve threat detection, enrich security alerts, and stay informed about emerging cyber threats through collaborative threat intelligence sharing.
+
+📚 **Learning never stops! One day closer to becoming a SOC Analyst.**
+
+#Day60 #100DaysOfCybersecurity #MISP #ThreatIntelligence #SOCAnalyst #CyberSecurity #SIEM #IOC #BlueTeam #CyberThreatIntelligence
