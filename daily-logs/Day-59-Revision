@@ -1,0 +1,72 @@
+# 🔐 Day 59/100 – 100 Days of Cybersecurity Learning
+
+## 📚 Topic: Cybersecurity Revision & Concept Strengthening
+
+Today, I focused on revising previously learned cybersecurity concepts and strengthening my fundamentals, particularly from a **SOC Analyst L1 perspective**.
+
+Rather than exploring a completely new topic, I dedicated the day to reviewing important concepts, understanding their connections, and reinforcing my technical knowledge.
+
+### 📌 Topics Revised
+
+**1. SOC Fundamentals**
+- SOC operations and responsibilities.
+- Alert triage and investigation.
+- Incident escalation and response workflow.
+
+**2. Networking Fundamentals**
+- TCP/IP model.
+- DNS, HTTP and HTTPS.
+- Common ports and protocols.
+
+**3. SIEM Tools**
+- Wazuh.
+- Splunk.
+- Microsoft Sentinel.
+
+**4. Log Analysis**
+- Windows Event Logs.
+- Linux Authentication Logs.
+- Sysmon Event Monitoring.
+
+**5. Threat Intelligence**
+- Indicators of Compromise (IOCs).
+- VirusTotal.
+- MISP fundamentals.
+- Threat intelligence lifecycle.
+
+**6. MITRE ATT&CK Framework**
+- Tactics, Techniques and Procedures (TTPs).
+- Understanding attacker behavior.
+- Mapping suspicious activities to ATT&CK techniques.
+
+**7. Incident Response**
+- Preparation.
+- Identification.
+- Containment.
+- Eradication.
+- Recovery.
+- Lessons Learned.
+
+### 💡 Key Takeaways
+
+- Regular revision improves technical understanding.
+- Strong networking and operating system fundamentals are essential for SOC analysts.
+- Log analysis and alert investigation are important SOC skills.
+- Understanding SIEM tools helps improve security monitoring capabilities.
+
+### 🎯 Today's Goal
+
+Strengthen my existing knowledge, improve technical confidence, and prepare myself for real-world SOC Analyst L1 responsibilities.
+
+### 📈 Progress Tracker
+
+- [x] Day 61 – Cybersecurity Revision
+- [x] SOC Fundamentals Revision
+- [x] Networking Revision
+- [x] SIEM & Log Analysis Revision
+- [x] Threat Intelligence & MITRE ATT&CK Revision
+- [x] Incident Response Revision
+
+**Consistency over perfection. One day closer to becoming a SOC Analyst! 🚀**
+
+#100DaysOfCybersecurity #Cybersecurity #SOCAnalyst #SIEM #Wazuh #ThreatIntelligence #MITREATTACK #IncidentResponse #LearningInPublic
