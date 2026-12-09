@@ -1,0 +1,32 @@
+# Day 62/100 – 100 Days of Cybersecurity Learning
+
+## Topic: Phishing Analysis & Phishing Analysis 2
+
+**Platform:** Blue Team Labs Online (BTLO)
+
+### Today's Progress
+Completed two practical challenges:
+- Phishing Analysis
+- Phishing Analysis 2
+
+### Key Learnings
+- Analysing suspicious email addresses and domains.
+- Understanding email hostnames and domain names.
+- Investigating email headers.
+- Identifying phishing indicators.
+- Understanding SPF, DKIM and DMARC.
+- Recognising suspicious sender information and email infrastructure.
+
+### Skills Practised
+- Email Security Analysis
+- Phishing Investigation
+- Email Header Analysis
+- Threat Detection
+- SOC Investigation Fundamentals
+
+### Key Takeaway
+Phishing analysis requires examining multiple indicators, including sender details, email headers, domains and suspicious links, rather than relying on the email's appearance alone.
+
+**Status:** Completed ✅
+
+#100DaysOfCybersecurity #Day63 #PhishingAnalysis #BTLO #SOCAnalyst #CyberSecurity
