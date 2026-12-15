@@ -1,0 +1,24 @@
+🚀 **100 Days of Cybersecurity – Day 65**
+
+🔐 **Today's Focus: Email Phishing Analysis**
+
+Today, I focused on understanding how to investigate suspicious emails from a SOC Analyst's perspective.
+
+📚 **What I Learned:**
+
+🔹 Types of phishing attacks (Spear Phishing, Whaling, BEC, etc.)
+🔹 Email header analysis
+🔹 Understanding SPF, DKIM and DMARC
+🔹 Identifying suspicious senders and spoofed domains
+🔹 URL and attachment analysis
+🔹 IOC extraction and investigation
+🔹 Using tools like VirusTotal, URLScan.io, ANY.RUN and MXToolbox
+🔹 Phishing incident classification and reporting
+
+🎯 **Key Takeaway:**
+
+Email phishing analysis is not just about identifying suspicious emails. It's about investigating indicators, understanding potential impact, and making informed decisions to protect an organization.
+
+Every day, learning something new and strengthening my SOC Analyst skills! 💻
+
+#100DaysOfCybersecurity #Day67 #CyberSecurity #SOCAnalyst #PhishingAnalysis #EmailSecurity #BlueTeam #InfoSec #ThreatDetection #IncidentResponse
