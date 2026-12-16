@@ -1,0 +1,28 @@
+🔐 **Cybersecurity Awareness: Understanding Brute Force Attacks**
+
+Today, I explored one of the most common password-based cyberattacks: **Brute Force Attacks**.
+
+A brute force attack occurs when an attacker repeatedly tries different username and password combinations until the correct credentials are discovered.
+
+🔍 **Key Points I Learned:**
+
+🔹 Attackers use automated tools to guess passwords.
+🔹 Weak and predictable passwords make accounts vulnerable.
+🔹 Credential stuffing uses previously leaked credentials.
+🔹 Account lockout policies can help prevent repeated login attempts.
+
+🛡️ **How to Stay Protected?**
+
+✅ Use strong and unique passwords.
+✅ Enable Multi-Factor Authentication (MFA).
+✅ Implement account lockout and rate-limiting policies.
+✅ Monitor unusual login attempts.
+✅ Use SIEM tools to detect suspicious authentication activities.
+
+💡 **SOC Analyst Perspective:**
+
+Brute force attacks can generate multiple failed login events. As a SOC Analyst, identifying unusual login patterns, analyzing source IPs, and investigating authentication logs are important steps in detecting potential threats.
+
+**Learning cybersecurity is not just about understanding attacks; it's about knowing how to detect and prevent them.**
+
+#CyberSecurity #SOCAnalyst #BruteForceAttack #InformationSecurity #ThreatDetection #MFA #CyberAwareness #100DaysOfCybersecurity
