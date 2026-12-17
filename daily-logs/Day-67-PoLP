@@ -1,0 +1,28 @@
+🔐 **Day 67 of My Cybersecurity Learning Journey**
+
+🚨 **Topic: Understanding the Principle of Least Privilege (PoLP)**
+
+Today, I explored the Principle of Least Privilege (PoLP), an important concept in cybersecurity.
+
+🔍 **What is Least Privilege?**
+
+It means giving users, applications, and systems only the minimum permissions required to perform their tasks.
+
+💡 **Why is it important?**
+
+✅ Reduces unauthorized access.  
+✅ Limits the impact of compromised accounts.  
+✅ Prevents privilege escalation risks.  
+✅ Strengthens overall security.
+
+🛡️ **Real-World Example:**
+
+An employee who only needs to view files should not have administrator access to modify or delete critical system data.
+
+📌 **Key Takeaway:**
+
+Not every user needs full access. Restricting permissions can significantly reduce an organization's attack surface.
+
+Continuing to learn, practice, and grow in cybersecurity! 🚀
+
+#Day67 #CyberSecurity #InformationSecurity #SOCAnalyst #LeastPrivilege #BlueTeam #CyberAwareness #100DaysOfCybersecurity
