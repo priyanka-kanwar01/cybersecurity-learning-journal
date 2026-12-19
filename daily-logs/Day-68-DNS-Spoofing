@@ -1,0 +1,37 @@
+🔐 **Day 68 of My Cybersecurity Learning Journey**
+
+🚨 **Today's Topic: DNS Spoofing (DNS Cache Poisoning)**
+
+Today, I explored DNS Spoofing, a cyberattack in which attackers manipulate DNS records to redirect users from legitimate websites to malicious ones.
+
+🔍 **How Does It Work?**
+
+1️⃣ An attacker manipulates DNS responses or cache records.
+2️⃣ A victim tries to access a legitimate website.
+3️⃣ The manipulated DNS response redirects the victim to a fake website.
+4️⃣ The victim may unknowingly share sensitive information.
+
+⚠️ **Potential Risks:**
+- Credential theft
+- Phishing attacks
+- Data theft
+- Malware distribution
+
+🛡️ **Prevention Techniques:**
+✅ Use DNSSEC where supported.
+✅ Keep DNS servers updated.
+✅ Use trusted DNS resolvers.
+✅ Monitor unusual DNS traffic.
+✅ Implement network security monitoring.
+
+💡 **SOC Analyst Perspective:**
+
+Monitoring unusual DNS queries, suspicious domain resolutions, and unexpected DNS response patterns can help identify potential DNS-based attacks.
+
+📌 **Key Takeaway:**
+
+DNS is one of the foundations of internet communication, and securing it is essential for protecting users and organizations.
+
+Learning something new every day and moving one step closer to becoming a SOC Analyst! 🚀
+
+#Day68 #CyberSecurity #DNSSpoofing #SOCAnalyst #BlueTeam #NetworkSecurity #CyberAwareness #100DaysOfCybersecurity
