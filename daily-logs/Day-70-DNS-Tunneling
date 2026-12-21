@@ -1,0 +1,36 @@
+🔐 **Day 70/100 – Understanding DNS Tunneling: A Hidden Cybersecurity Threat**
+
+Not all malicious network traffic looks suspicious!
+
+Today, I explored **DNS Tunneling**, a technique attackers use to hide malicious communication inside DNS queries and responses.
+
+🚨 **What is DNS Tunneling?**
+
+DNS tunneling abuses the Domain Name System (DNS) protocol to transfer data between an infected system and an attacker's server.
+
+Since DNS traffic is commonly allowed through firewalls, attackers may exploit it to bypass network security controls.
+
+🔍 **Key Points I Learned:**
+
+🔹 Attackers encode data within DNS queries.
+🔹 DNS can be used for Command and Control (C2) communication.
+🔹 Sensitive information may be exfiltrated through DNS traffic.
+🔹 Unusual DNS request patterns can indicate suspicious activity.
+
+🛡️ **How SOC Analysts Can Detect DNS Tunneling:**
+
+✅ Monitor unusually high DNS query volumes.
+✅ Investigate unusually long or random-looking domain names.
+✅ Identify frequent requests to suspicious domains.
+✅ Analyze DNS logs for abnormal traffic patterns.
+✅ Use SIEM tools to correlate suspicious DNS activity.
+
+💡 **Key Takeaway:**
+
+DNS is not just used to resolve domain names. If misused, it can become a communication channel for attackers.
+
+As a SOC Analyst, understanding abnormal DNS behaviour is essential for effective threat detection and network monitoring.
+
+📚 **Learning never stops. One day, one concept, one step closer to becoming a cybersecurity professional!**
+
+#Day70 #100DaysOfCybersecurity #CyberSecurity #SOCAnalyst #DNSTunneling #ThreatDetection #BlueTeam #SIEM #NetworkSecurity #CyberAwareness
